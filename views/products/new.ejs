@@ -1,0 +1,12 @@
+<h2>Thêm sản phẩm</h2>
+<form method="POST" action="/products/new">
+  <input class="form-control mb-2" name="name" placeholder="Tên">
+  <input class="form-control mb-2" name="price" placeholder="Giá" type="number">
+  <input class="form-control mb-2" name="quantity" placeholder="Số lượng" type="number">
+  <select class="form-control mb-2" name="supplierId">
+    <% suppliers.forEach(s => { %>
+      <option value="<%= s._id %>"><%= s.name %></option>
+    <% }) %>
+  </select>
+  <button class="btn btn-primary">Lưu</button>
+</form>
